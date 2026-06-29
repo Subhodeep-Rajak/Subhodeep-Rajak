@@ -1,16 +1,23 @@
-## Hi there 👋
+# Subhodeep Rajak
 
-<!--
-**Subhodeep-Rajak/Subhodeep-Rajak** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science student and independent developer building apps, tools, and digital projects under **APEX Studio**.
 
-Here are some ideas to get you started:
+I focus on practical software, clean user experience, and privacy-conscious application design.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Current Work
+
+### APEX Studio
+
+**APEX Studio** is my independent open-source software brand and the official home for my independently developed projects.
+
+- Organization: [APEX Studio](https://github.com/Apex-Studio-OSS)
+- Current project: [Flow](https://github.com/Apex-Studio-OSS/Flow)
+- Flow website: [Flow Website](https://apex-studio-oss.github.io/Flow-Website/)
+
+## Focus Areas
+
+- Android applications
+- Local-first software
+- Personal finance tools
+- Web and mobile development
+- Open-source project publishing

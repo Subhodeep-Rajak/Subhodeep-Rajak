@@ -1,6 +1,8 @@
 # Subhodeep Rajak
 
-I’m the Founder of [APEX Studio](https://github.com/APEX-Studio-OSS) and an independent Android developer. Alongside my computer science studies, I build apps that make everyday tasks easier without asking people for data the app doesn’t need.
+I’m the Founder of [APEX Studio](https://apexstudiooss.com/) and an independent Android developer. Alongside my computer science studies, I build apps that make everyday tasks easier without asking people for data the app doesn’t need.
+
+[Founder profile](https://apexstudiooss.com/founder/subhodeep-rajak/) · [APEX Studio on GitHub](https://github.com/APEX-Studio-OSS)
 
 ## APEX Studio
 
@@ -10,13 +12,13 @@ I handle product design, development, testing, and releases. That means deciding
 
 ## Flow: A local-first Android expense tracker
 
-I built Flow to give people a digital alternative to tracking expenses by hand without asking them to store their financial records with a software provider. Flow lets users record expenses, plan budgets, and review their spending without creating an account. Financial records are stored on the device, and users can export a backup when they choose.
+I built Flow as a digital alternative to tracking expenses by hand. It lets users record expenses, plan budgets, and review their spending without creating an account. Flow stores expenses and budgets on the device and lets users export a backup when they choose.
 
 One design decision I made was to add an Android Quick Settings tile that opens the expense form directly. That saves users from navigating through the app for a task they may repeat several times a day.
 
 Flow is built with React, Next.js, and TypeScript and packaged for Android with Capacitor.
 
-[Google Play](https://play.google.com/store/apps/details?id=com.flow.apex) · [Source code](https://github.com/APEX-Studio-OSS/Flow) · [Project website](https://apex-studio-oss.github.io/Flow-Website/)
+[Google Play](https://play.google.com/store/apps/details?id=com.flow.apex) · [Source code](https://github.com/APEX-Studio-OSS/Flow) · [Flow website](https://apexstudiooss.com/store/flow/)
 
 ## How I build
 
